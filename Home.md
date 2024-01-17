@@ -1,4 +1,4 @@
-# tkchart
+# tkchart - 1.0.4
 <hr>
 <br>
 
@@ -39,7 +39,7 @@ Create a LineChart
     ``y_data`` : str ,int, float<br>
     ``x_data`` : str ,int, float<br>
     ``y_data_max`` : int ,float<br>
-    ``x_data_min_max`` : touple(min ,max) <br>
+    ``x_data_min_max`` : touple(min:int ,max:int) <br>
     ``y_values_decimals`` : int<br>
     ``x_values_decimals`` : int<br>
 
@@ -61,6 +61,7 @@ Create a LineChart
 - ##  Methods
     
     #### ``1. configure``: use to change LineChart attributes
+    support **kwargs
     ```
     width 
     height 
@@ -131,6 +132,24 @@ Create a LineChart
     row
     rowspan
     sticky
+    ```
+
+    #### ``6. place_forget`` : use to place forget the chart<br>
+    #### ``7. pack_forget`` : use to pack forget the chart<br>
+    #### ``8. grid_forget`` : use to grid forget the chart<br>
+    #### ``9. place_back`` : use to place chart in the old location after place forget<br>
+    #### ``10. pack_back`` : use to pack chart in the old location after pack forget<br>
+    #### ``11. grid_back`` : use to grid chart in the old location after grid forget<br>
+    #### ``12. hide_all`` : use to hide all the lines<br>
+    support **kwargs
+    ```
+    state: Bool
+    ```
+    #### ``13. hide`` : use hide a specific line<br>
+    support **kwargs
+    ```
+    line: tkchart.Line
+    state: bool
     ```
     
 
@@ -363,10 +382,9 @@ loop()
 
 root.mainloop()
 ```
+output:
 
-
-### output
-https://github.com/Thisal-D/tkchart/assets/93121062/327c328f-9eff-43ee-8fe9-6a7755a7c676
+https://github.com/Thisal-D/tkchart/assets/93121062/70d53841-86aa-48fa-9e89-6d2359d550a5
 
 
 
@@ -376,3 +394,8 @@ https://github.com/Thisal-D/tkchart/assets/93121062/327c328f-9eff-43ee-8fe9-6a77
 ## For more details 
 
 ##  Pypi.org   :   <a href="https://pypi.org/project/tkchart/"><i>tkchart</i></a>
+
+<br>
+<br>
+
+### Special thanks to <a href="https://github.com/childeyouyu" target="_blank">childeyouyu</a> for valuable ideas and support in the development of this project. 
