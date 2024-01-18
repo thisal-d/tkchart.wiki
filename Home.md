@@ -1,13 +1,16 @@
 ![Example Image](https://drive.google.com/uc?export=view&id=16Y00GIKEpmC4t3gAlUv7IJutE4yzFszo)
-![Example Image](https://drive.google.com/uc?export=view&id=1kMVifs_1oLZPyQkX4mHGyPWThbqj8nNU)
+![Example Image](https://drive.google.com/uc?export=view&id=1YqYcKm0ear9j2NB2BtOlWTvajubi6ZTH)
+
 <hr>
 
-# tkchart - 1.0.4
+# tkchart - 1.0.5
 <hr>
 <br>
 
-#### you need to import package first
+#### you need to install package first
+> pip install tkchart
 
+#### you need to import package 
 > import tkchart
 
 ## Mainly there are 2 objects. 
