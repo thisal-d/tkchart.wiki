@@ -3,14 +3,12 @@
    
 [![Downloads](https://static.pepy.tech/badge/tkchart)](https://pepy.tech/project/tkchart)
 [![Downloads](https://static.pepy.tech/badge/tkchart/month)](https://pepy.tech/project/tkchart)
-[![Downloads](https://static.pepy.tech/badge/tkchart/week)](https://pepy.tech/project/tkchart)
 
 </div>
 <div align="center">
 
 <img src="https://drive.google.com/thumbnail?id=16Y00GIKEpmC4t3gAlUv7IJutE4yzFszo&sz=w900">
-<img src="https://drive.google.com/thumbnail?id=1yPe45nAGH0KgwQ2e57KubvMLyQkOV7XX&sz=w180">
-
+<img src="https://drive.google.com/thumbnail?id=1YH8qrj3vG2q3Z6d3xa4DUC690bH5IeR-&sz=w180">
 
 </div>
 
@@ -22,7 +20,7 @@
 <br>
 <br>
 
-## tkchart - 1.3.0
+## tkchart - 1.3.1
 
 ### Examples
 - <div align="center"><img src="https://drive.google.com/thumbnail?id=1_fLJaHHxNYf8Hviu_I7HKIst_l2m5_A0&sz=w900"></div> 
