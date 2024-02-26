@@ -8,7 +8,9 @@
 <div align="center">
 
 <img src="https://drive.google.com/thumbnail?id=16Y00GIKEpmC4t3gAlUv7IJutE4yzFszo&sz=w900">
-<img src="https://drive.google.com/thumbnail?id=1YH8qrj3vG2q3Z6d3xa4DUC690bH5IeR-&sz=w180">
+
+<img src="https://drive.google.com/thumbnail?id=1s4KLDwNsGLOvTHo6Ma_vbriLr8VwXW3N&sz=w180">
+
 
 </div>
 
@@ -20,7 +22,7 @@
 <br>
 <br>
 
-## tkchart - 1.3.1
+## tkchart - 1.3.3
 
 ### Examples
 - <div align="center"><img src="https://drive.google.com/thumbnail?id=1_fLJaHHxNYf8Hviu_I7HKIst_l2m5_A0&sz=w900"></div> 
